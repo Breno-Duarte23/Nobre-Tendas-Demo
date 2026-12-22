@@ -1,4 +1,4 @@
-:HL["/Nobre-Tendas-Demo/_next/static/chunks/2n9kzhwnb0hya.css","style"]
+:HL["/Nobre-Tendas-Demo/_next/static/chunks/27twrna3xc3zf.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"/_not-found","h":96,"c":"$Q2"}]]
-0:{"b":"H5EXt4c48UCvSmsiPGVYp","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"gpYfZRnE2rDyae14foUy2","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
